@@ -1,3 +1,4 @@
+* 2026-12-18 - AB#292: .NET v11 the workflow files.
 * 2026-12-18 - AB#292: Fix serialization error.
 * 2026-11-17 - AB#270: Turn on Application Insights.
 * 2026-10-16 - AB#248: Rename cd-aks.yaml to cd-aks.yml.
